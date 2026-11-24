@@ -5999,9 +5999,9 @@ pub(crate) mod fixture;
 #[cfg(all(unix, any(test, feature = "test-support")))]
 #[path = "remote_test_support.rs"]
 pub(crate) mod seams;
-#[cfg(all(test, unix))]
-#[path = "remote_tests.rs"]
-mod tests;
 #[cfg(unix)]
 #[path = "remote/source_cancel.rs"]
 mod source_cancel;
+#[cfg(all(test, unix))]
+#[path = "remote_tests.rs"]
+mod tests;
